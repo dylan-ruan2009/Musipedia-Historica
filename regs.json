@@ -1,0 +1,128 @@
+{
+    "USA": {
+        "pin": "pinusa",
+        "zoom": {
+            "x": 18,
+            "y": 50
+        }
+    },
+    "MEU": {
+        "pin": "pinmeu",
+        "zoom": {
+            "x": 51,
+            "y": 58
+        }
+    },
+    "NAF": {
+        "pin": "pinnaf",
+        "zoom": {
+            "x": 53.5,
+            "y": 40
+        }
+    },
+    "SA": {
+        "pin": "pinsa",
+        "zoom": {
+            "x": 75,
+            "y": 40
+        }
+    },
+    "ME": {
+        "pin": "pinme",
+        "zoom": {
+            "x": 65,
+            "y": 47
+        }
+    },
+    "EA": {
+        "pin": "pinea",
+        "zoom": {
+            "x": 90,
+            "y": 50
+        }
+    },
+    "CA": {
+        "pin": "pinca",
+        "zoom": {
+            "x": 20,
+            "y": 40
+        }
+    },
+    "SC": {
+        "pin": "pinsc",
+        "zoom": {
+            "x": 51.5,
+            "y": 68
+        }
+    },
+    "RUS":{
+        "pin": "pinrus",
+        "zoom": {
+            "x": 67,
+            "y": 65
+        }
+    },
+    "SEA":{
+        "pin": "pinsea",
+        "zoom": {
+            "x": 87,
+            "y": 36
+        }
+    },
+    "CEA":{
+        "pin": "pincea",
+        "zoom": {
+            "x": 72,
+            "y": 53
+        }
+    },
+    "SOA":{
+        "pin": "pinsoa",
+        "zoom": {
+            "x": 30,
+            "y": 28
+        }
+    },
+    "SAF":{
+        "pin": "pinsaf",
+        "zoom": {
+            "x": 62,
+            "y": 30
+        }
+    },
+    "SOAF":{
+        "pin": "pinsoaf",
+        "zoom": {
+            "x": 62,
+            "y": 23
+        }
+    },
+    "CAN":{
+        "pin": "pincan",
+        "zoom": {
+            "x": 24,
+            "y": 62
+        }
+    },
+    "OEA":{
+        "pin": "pinoea",
+        "zoom": {
+            "x": 100,
+            "y": 16.5
+        }
+    },
+    "LSOA":{
+        "pin": "pinlsoa",
+        "zoom": {
+            "x": 32,
+            "y": 10
+        }
+    },
+    "AU":{
+        "pin": "pinau",
+        "zoom": {
+            "x": 94,
+            "y": 18
+        }
+    }
+}
