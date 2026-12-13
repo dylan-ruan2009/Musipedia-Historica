@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bona+Nova+SC:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>Musipedia Historica</title>
+    <style>
+        .main{
+            padding: 4% 4%;
+        }
+        body {
+            margin: 0;
+            font-family: "EB Garamond", serif;
+            overflow-x: hidden;
+            overflow-y: auto;
+            scrollbar-width: none;
+            -ms-overflow-style: none; 
+        }
+        .left-backdrop {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 48%;
+            height: 100%;
+            background: linear-gradient(
+                to right,
+                rgba(11, 15, 25, 0.78) 0%,
+                rgba(11, 15, 25, 0.55) 75%,
+                rgba(11, 15, 25, 0) 100%
+            );
+            backdrop-filter: blur(4px);
+            z-index: 1;
+        }
+        .stats-section::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 100%;
+            height: 5vh;
+            background: linear-gradient(
+                to bottom,
+                rgba(11, 15, 25, 0) 0%,
+                #FAF6EE 100% 
+            );
+            pointer-events: none;
+            z-index: 3;
+        }   
+
+        html::-webkit-scrollbar,
+        body::-webkit-scrollbar {
+            display: none;
+        }
+
+        .upper-panel {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 70px;
+            display: flex;
+            z-index: 1000;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+        }
+
+        .logo-box {
+            width: 100px; 
+            height: 100%;
+            background-color: #ffffff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0; 
+        }
+
+        .logo-box img {
+            width: 44px;
+            height: 44px;
+            object-fit: contain;
+        }
+
+        .nav-tabs {
+            display: flex;
+            flex: 1; 
+            height: 100%;
+        }
+
+        .nav-tabs a {
+            flex: 1; 
+            background-color: #e23800;
+            color: #ffffff;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 200%;
+            box-sizing: border-box; 
+            border-bottom: 5px solid #9e2700; 
+            transition: background-color 0.2s ease, border-bottom-color 0.2s ease;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+
+        .nav-tabs a:hover,
+        .nav-tabs a.active {
+            background-color: #9e2700;
+            border-bottom-color: #6b1a00;
+        }
+
+        .page-content {
+            padding: 0; 
+            min-height: 150vh;
+            background-color: #FAF6EE;
+        }
+        .stats-section {
+            background-image: 
+            linear-gradient(
+                to right,
+                rgba(11, 15, 25, 0.82) 0%,
+                rgba(11, 15, 25, 0.55) 38%,
+                rgba(11, 15, 25, 0) 55%
+            ),
+            url('squaregrid.png');
+            position: relative;
+            width: 100%;
+            min-height: 80vh;
+            background-size: 100% 100%;
+            background-position: center;
+            background-repeat: no-repeat;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 6%;
+        }
+
+        /* 3 Stats in a vertical column on the left */
+        .stats-column {
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+            padding: 40px;
+            border-radius: 16px;
+            color: white;
+            z-index: 2;
+        }
+
+        /* Initial hidden state + slide-in from left animation */
+        .stat-item {
+            opacity: 0;
+            transform: translateX(-15%);
+            animation: slideFadeIn 0.8s ease-out forwards;
+        }
+
+        /* Stagger the arrival of each of the 3 stats */
+        .stat-item:nth-child(1) {
+            animation-delay: 0.2s;
+        }
+        .stat-item:nth-child(2) {
+            animation-delay: 0.5s;
+        }
+        .stat-item:nth-child(3) {
+            animation-delay: 0.8s;
+        }
+
+        .stat-item h2 {
+            font-size: 300%;
+            color: #00aae2;
+            text-shadow: 4px 4px 8px rgba(0, 0, 0, 1);
+            -webkit-text-stroke: 2px black; 
+            paint-order: stroke fill; 
+        }
+
+        .stat-item p {
+            color: #e23800;
+            font-size: 150%;
+            opacity: 1;
+            text-shadow: 4px 4px 8px rgba(0, 0, 0, 1);
+            -webkit-text-stroke: 2px black; 
+            paint-order: stroke fill;
+        }
+
+        .globe-gif {
+            filter: drop-shadow(0px 0px 10px rgba(0, 0, 0, 1));
+            position: absolute;
+            right: 20%;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 28%;
+            height: auto;
+            object-fit: contain;
+        }
+
+        @keyframes slideFadeIn {
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="upper-panel">
+    <div class="logo-box">
+        <img src="icon.png" alt="Site Logo">
+    </div>
+    <nav class="nav-tabs">
+      <a href="index.html">Home</a>
+      <a href="tutorial.html">Tutorial</a>
+      <a href="map.html">Map</a>
+      <a href="mission.html" class="active">Mission</a>
+      <a href="submission.html">Submission</a>
+    </nav>
+    </header>
+    <section class="stats-section">
+            <div class="stats-column">
+            <div class="stat-item">
+                <h2>140+</h2>
+                <p>Entries of historical music preserved</p>
+            </div>
+            <div class="stat-item">
+                <h2>Over 5 centuries</h2>
+                <p>Worth of music, politics, and history documented</p>
+            </div>
+            <div class="stat-item">
+                <h2>18</h2>
+                <p>Geographical regions covered for all entries</p>
+            </div>
+        </div>
+
+        <img src="SpinningEarth.gif" alt="Spinning Globe" class="globe-gif">
+
+    </section>
+    <main class="page-content">
+    </main>
+</body>
+<footer style="padding: 1% 2%; text-align: left; font-size: 75%; color: #666666;">
+  &copy; 2026 Musipedia Historica. All rights reserved.
+</footer>
+</html>
