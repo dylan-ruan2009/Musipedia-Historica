@@ -20,48 +20,54 @@ html, body {
 }
 
 .date-range {
-    position: absolute;
-    top: 3%;
-    left: 50%;
-    transform: translateX(-50%);
+  position: absolute;
+  top: 3%;
+  left: 50%;
+  transform: translateX(-50%);
 
-    font-family: "Libre Franklin", sans-serif;
-    font-size: 48px;
-    font-weight: 900;
+  font-family: "Libre Franklin", sans-serif;
+  font-size: 48px;
+  font-weight: 900;
+  opacity: 1;
+  transition: opacity 0.3s ease;
 
-    color: black;
-    -webkit-text-stroke: 0.5px white;
+  color: black;
+  -webkit-text-stroke: 0.5px white;
 
-    background: rgba(60, 60, 60, 0.5);
-    padding: 8px 18px;
-    border-radius: 8px;
+  background: rgba(60, 60, 60, 0.5);
+  padding: 8px 18px;
+  border-radius: 8px;
 
-    z-index: 100;
-    white-space: nowrap;
+  z-index: 100;
+  white-space: nowrap;
+}
+
+.date-range:hover {
+  opacity: 0;
 }
 
 .dates {
-    position: absolute;
-    display: flex;
-    justify-content: space-between;
-    align-items: flex-start;
-    width: 56.5%;
-    left: 37%;
-    top: 94%; 
-    font-family: "EB Garamond", serif;
-    font-weight: 1300;
-    font-size: 18px;
+  position: absolute;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  width: 56.5%;
+  left: 37%;
+  top: 94%; 
+  font-family: "EB Garamond", serif;
+  font-weight: 1300;
+  font-size: 18px;
 
-    color: rgb(0, 0, 0);
-    -webkit-text-stroke: .15px white;
-    text-shadow:
-        0.5px 0 0 white,
-        -0.5px 0 0 white;
-    text-shadow:
-        1px 1px 0 black,
-        -1px -1px 0 black,
-        1px -1px 0 black,
-        -1px 1px 0 black;
+  color: rgb(0, 0, 0);
+  -webkit-text-stroke: .15px white;
+  text-shadow:
+      0.5px 0 0 white,
+      -0.5px 0 0 white;
+  text-shadow:
+      1px 1px 0 black,
+      -1px -1px 0 black,
+      1px -1px 0 black,
+      -1px 1px 0 black;
     
 }
 
