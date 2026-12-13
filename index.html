@@ -3,23 +3,173 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bona+Nova+SC:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
-    <title>Document</title>
+    <title>Home Page</title>
+    <style>
+        .main{
+            padding: 4% 4%;
+        }
+        body {
+            margin: 0;
+            font-family: "EB Garamond", serif;
+            overflow-x: hidden;
+            overflow-y: auto;
+            scrollbar-width: none;
+            -ms-overflow-style: none; 
+        }
+
+        html::-webkit-scrollbar,
+        body::-webkit-scrollbar {
+            display: none;
+        }
+
+        .upper-panel {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 70px;
+            display: flex;
+            z-index: 1000;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+        }
+
+        .logo-box {
+            width: 100px; 
+            height: 100%;
+            background-color: #ffffff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0; 
+        }
+
+        .logo-box img {
+            width: 44px;
+            height: 44px;
+            object-fit: contain;
+        }
+
+        .nav-tabs {
+            display: flex;
+            flex: 1; 
+            height: 100%;
+        }
+
+        .nav-tabs a {
+            flex: 1; 
+            background-color: #e23800;
+            color: #ffffff;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 200%;
+            box-sizing: border-box; 
+            border-bottom: 5px solid #9e2700; 
+            transition: background-color 0.2s ease, border-bottom-color 0.2s ease;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+
+        .nav-tabs a:hover,
+        .nav-tabs a.active {
+            background-color: #9e2700;
+            border-bottom-color: #6b1a00;
+        }
+
+        .page-content {
+            padding: 0; 
+            min-height: 150vh;
+            background-color: #f4f6f8;
+        }
+        .banner {
+            width: 100%;
+        }
+
+        .banner img {
+            margin-top: 0%;
+            width: 100%;
+            height: auto; 
+            display: block; 
+        }
+        .image-set {
+            display: flex;
+            justify-content: center; 
+            align-items: center;
+            gap: 4%;
+            margin-top: 4%; 
+        }
+
+        .image-set img {
+            width: 45%;           
+            height: auto; 
+            display: block;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 1);
+            border-radius: 4px; 
+        }
+    </style>
 </head>
 <body>
-    <nav>
-        <ul>
-            <li><a href="index.html">"Home"</a></li>
-            <li><a href="tutorial.html">"Tutorial"</a></li>
-            <li><a href="map.html">"Map"</a></li>
-            <li><a href="mission.html">"Mission"</a></li>
-            <li><a href="submissions.html">"Submission"</a></li>
-        </ul>
+    <header class="upper-panel">
+    <div class="logo-box">
+        <img src="icon.png" alt="Site Logo">
+    </div>
+    <nav class="nav-tabs">
+      <a href="home.html" class="active">Home</a>
+      <a href="tutorial.html">Tutorial</a>
+      <a href="map.html">Map</a>
+      <a href="mission.html">Mission</a>
+      <a href="submission.html">Submission</a>
     </nav>
+    </header>
 
-    <section id = "Home-Page">
-        <div>
+    <main class="page-content">
+        <div class="banner">
+            <img src="MUSIPEDIA HISTORICA (1).png" alt="Banner">
         </div>
-    </section>
+        <div class = "main">
+            <h1 font-size: 1000%; style = "text-align: center">MUSIPEDIA HISTORICA</h1>
+            <h1 font-size: 200%; style = "text-align: center; font-weight: 900;">————————————————————————</h1>
+            <br>
+            <p style= "font-size: 115%;">Musipedia Historica is a non-profit website/organization dedicated to preserving the culturally rich and musically complex history of political music. More specifically, political music that expresses themes of anti-authority, political advocacy, religious freedom, social advocacy, revolution/rebellion, and protest.</p>
+            <br>
+            <p style = "font-size: 115%">The website contains an interactive map, with a timeline slider to navigate between 50 year increments of political music history between c. 1500 - 2000s. Pieces are preserved in historic 'entries' with different boxed sections.</p>
+            <p style = "font-size: 115%; text-indent: 4%">- The left side contains the historical context surrounding the piece, its central theme, its political/social significance throughout time, and/or a fact about the piece.</p>
+            <p style = "font-size: 115%; text-indent: 4%">- The top side contains the piece's title, author, estimated year, and region.</p>
+            <p style = "font-size: 115%; text-indent: 4%">- The right side encompasses two different sections: the upper panel contains a video containing a musical performance/rendition of the song (if available), and the bottom contains 4 important lines from the piece.</p>
+            <p style = "font-size: 115%; text-indent: 8%">- If you hover over the third line, an explanation and translation for the designated lyric pops up on the right, revealing the line's connection to the central theme of the piece.</p>
+            <p style = "font-size: 115%; text-indent: 4%">- The center contains an image that's either related to or directly detailing the event of the piece</p>
+            <div class = "image-set">
+                <img src="demo2.png" alt="demo 2">
+                <img src="demo1.png" alt="demo 1">
+            </div>
+            <p style = "font-size: 115%; font-style: italic; text-indent: 4%">Examples of map navigation</p>
+            <br>
+            <p style = "font-size: 115%; text-indent: 4%">Entries are grouped by regions, and only region pins will show upon initial launch of the website. Clicking each region pin zooms into that designated region, which will reveal entry pins for individual pieces, located by their respective geographical position on the map. Keep in mind that regions are not necessarily categorized by continents, nations, or national-regions. They are simply categorized by the available space of a post zoomed-in area on the map.</p>
+            <p style = "font-size: 115%; text-indent: 4%">There are different tabs at the top for each section of the website, including a home page (the current page you are on), a tutorial, the map itself, the mission, and entry submissions. Clicking on each tab will redirect you to that page, while keeping the upper navigation section visible (with the exception of the map page, where there will only be a button that brings you back to the home page).</p>
+            <br>
+            <div style="display: flex; align-items: flex-start; justify-content: flex-start; gap: 5%; margin-top: 4%;">
+                <img src="Portrait.jpeg" alt="portrait" style="width: 20%; height: auto; border-radius: 1%; box-shadow: 0 4px 8px rgba(0, 0, 0, 1); display: block; flex-shrink: 0;">
+                <div style="width: 60%;">
+                    <h1 style="margin-top: 0; line-height: 1; font-size: 250%; text-align: left;">ABOUT THE AUTHOR:</h1>
+                    <p style="margin-bottom: 0; text-indent: 4%">Hello, my name is Dylan Ruan. I am a current senior in highschool, and I began this project as a way to cultivate my deeply-rooted passion for history, music, and engineering. Over the summer of 2026, I started by designing the functionality of the main map itself, and after numerous iterations and external feedback to get the map where it is today, I began working on the separate pages documenting my project. The academic subtopic of historical music has always piqued my interest when I was younger, especially as I attentively watched videos encompassing the evolution of music itself. Now, I get to design, customize, and publish a researched website by integrating my love of historical music with my passion for engineering. Some of my hobbies also include: Taekwondo, piano, Heavy metal/Rock and Roll, and going to the gym.</p>
+                </div>
+            </div>
+            <br>
+            <h1 style="margin-top: 0; line-height: 1; font-size: 250%; text-align: center;">SOCIALS:</h1>
+            <div style="display: flex; justify-content: center; align-items: center; gap: 3%;">
+                <a href="https://www.youtube.com/@MusipediaHistorica" target="_blank" rel="noopener noreferrer" style="width: 5%; display: block;">
+                    <img src="ytb.webp" alt="YouTube" style="width: 100%; height: auto; display: block; background: transparent; box-shadow: 0 2px 4px rgba(0, 0, 0, 1);">
+                </a>
+            </div>
+        </class>
+    </main>
 </body>
+<footer style="padding: 1% 2%; text-align: left; font-size: 75%; color: #666666;">
+  &copy; 2026 Musipedia Historica. All rights reserved.
+</footer>
 </html>
