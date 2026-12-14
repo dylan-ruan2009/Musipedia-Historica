@@ -55,6 +55,7 @@ fetch("regs.json")
                 if (e.animationName !== "region-zoom") {
                     return;
                 }
+                backbutton.style.display = "block";
                 document.dispatchEvent(
                     new CustomEvent("regionzoomed", {
                         detail: {
@@ -128,6 +129,7 @@ backbutton.addEventListener( "click", () => {
     if (zoomlevel !== "regional") {
         return;
     }
+    backbutton.style.display = "none";
     vid.src = vid.src;
     const map = document.getElementById("map");
     const informationElements = [
