@@ -112,7 +112,7 @@
         }
 
         .page-content {
-            padding: 0; 
+            padding: 5% 0 0;
             min-height: 150vh;
             background-color: #FAF6EE;
         }
@@ -137,7 +137,6 @@
             padding: 0 6%;
         }
 
-        /* 3 Stats in a vertical column on the left */
         .stats-column {
             display: flex;
             flex-direction: column;
@@ -148,14 +147,12 @@
             z-index: 2;
         }
 
-        /* Initial hidden state + slide-in from left animation */
         .stat-item {
             opacity: 0;
             transform: translateX(-15%);
             animation: slideFadeIn 0.8s ease-out forwards;
         }
 
-        /* Stagger the arrival of each of the 3 stats */
         .stat-item:nth-child(1) {
             animation-delay: 0.2s;
         }
@@ -194,6 +191,29 @@
             width: 28%;
             height: auto;
             object-fit: contain;
+        }
+
+        .row{
+            display: flex;    
+            align-items: center;   
+            gap: 10%;             
+            max-width: 90%;       
+            margin: 20px auto;    
+        }
+
+        .row img{
+            width: 60%;         
+            height: auto;         
+            border-radius: 8px;      
+            flex-shrink: 0;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 1);
+            border-radius: 4px;          
+        }
+
+        .row figcaption {
+            font-size: 150%;
+            line-height: 1.5;
+            color: #333;
         }
 
         @keyframes slideFadeIn {
@@ -237,6 +257,39 @@
 
     </section>
     <main class="page-content">
+        <h1 font-size: 1000%; style = "text-align: left; margin-left: 4%;">The goal:</h1>
+        <figure class="row">
+            <figcaption>
+                    <p>Through Musipedia Historica, forgotten anthems and rare poems are brought into the spotlight as an archival work, and as a result the efforts of those involved in the piece's cause are immortalized through music. Pieces do not necessarily need criticism to be politically or socially significant. Whether it is a satire, hymn, or a folk-piece, their importance to the political and social environment of their time are worth remembering.</p>
+            </figcaption>
+            <img src="avillagechoir.jpg">
+        </figure>
+        <br>
+        <h1 font-size: 1000%; style = "text-align: left; margin-left: 4%;">Why music?:</h1>
+        <figure class="row">
+            <img src="musicrevolution.jpeg">
+            <figcaption>
+                    <p>Speeches and documents carry the literal meaning of a revolutionary effort, but it is equally fascinating to discover what that effort could've <i>sounded</i> like. Music's origins were not limited to enjoyment, as many historical pieces carry a political, religious, or social signifiace within a community. Expressing revolutionary and activist themes throughout music not only raises awareness, but it also shares a sound unique to the identity of musicians from that cultural background.</p>
+            </figcaption>
+        </figure>
+        <br>
+        <h1 font-size: 1000%; style = "text-align: left; margin-left: 4%;">Historical inaccuracy:</h1>
+        <figure class="row">
+            <figcaption>
+                    <p>Not every entry is perfectly dated, not every entry's origin is perfectly located, and not every historical context provides the full picture. History itself is faced with uncertainties, mistakes, and inacurracies, which includes the content of the website. But the focus is not on perfectly analyzing historical pieces, but to bring their significance to the surface, while presenting them as historically-accurate as possible. Our certainties of history are discovered through artifacts, testimonies, and thorough evaluations.</p>
+            </figcaption>
+            <img src="images/bleedingkansas.jpg">
+        </figure>
+        <div style="width: 85%; margin: 20px auto; text-align: center;">
+            <p style="font-size: 200%; line-height: 1.5; color: #333; margin-bottom: 20px;">
+                <i>Hopefully through the efforts of Musipedia Historica, the musical presence of revolutionary causes is preserved through a technologically illustrated archive.</i>
+            </p>
+            <img 
+                src="MUSIPEDIA HISTORICA (1).png" 
+                alt="Description" 
+                style="width: 100%; height: auto; border-radius: 8px; box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);"
+            >
+        </div>
     </main>
 </body>
 <footer style="padding: 1% 2%; text-align: left; font-size: 75%; color: #666666;">

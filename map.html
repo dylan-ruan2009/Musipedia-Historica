@@ -15,6 +15,18 @@
         <div class = "world-map">
             <div class = "map-container">   
                 <svg class = "map" id = "map" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 961 700" preserveAspectRatio="none">
+                <image
+                    id="landTextureImage"
+                    href="world-map-transparent.png"
+                    x="0"
+                    y="0"
+                    width="961"
+                    height="700"
+                    preserveAspectRatio="xMidYMid slice"
+                    transform="translate(0 10) scale(1 0.97)"
+                    pointer-events="none"
+                />
+                <g id="landShapes">
                 <path d="M957.93,483.21L957.87,482.97L957.95,483.08Z" fill="#dadada" stroke="#fff" stroke-width="0.5" id="TV" data-name="Tuvalu"/>
                 <path d="M489.23,634.12L488.92,634.14L488.98,633.9L489.28,633.9Z" fill="#dadada" stroke="#fff" stroke-width="0.5" id="BV" data-name="Bouvet Island"/>
                 <path d="M465.77,356.76L465.76,356.93L465.72,356.88L465.72,356.82Z" fill="#dadada" stroke="#fff" stroke-width="0.5" id="GI" data-name="Gibraltar"/>
@@ -272,6 +284,7 @@
                 <path d="M679.71,353.2L678.78,353.91L677.34,354.57L676.72,354.35L673.66,354.55L670.99,355.85L669.83,357.16L670.47,357.84L670.99,359.98L669.24,362.1L669.47,363.65L666.32,364.14L667.42,365.83L666.45,366.65L665.34,366.94L664.64,368.8L664.74,370.37L663.65,371.32L661.9,370.77L660.21,371.72L659.43,372.62L658.46,372.34L657.06,373.57L656.47,376.9L653.59,377.74L652.06,377.73L650.93,378.26L649.51,377.93L646.6,378.21L642.25,376.83L642.94,375.99L644.76,373.82L644.43,372.1L642.28,371.79L642.21,369.38L641.49,366.57L642.45,365.39L641.36,364.97L641.29,363.5L642.88,361.04L643.37,358.55L646.96,359.81L648.15,359.12L648.29,357.89L650.3,357.26L652.03,356.17L652.84,353.54L654.81,353.14L655.37,352.07L657.39,352.81L658.85,352.86L660.69,353.4L661.51,354.15L663.89,352.89L664.71,353.62L665.31,352.13L667.34,351.75L667.24,350.87L669.01,349.07L670.02,349.58L670.8,350.84L670.49,353.55L671.47,355L674.39,353.08L675.95,352.4L676.67,353.2L678.03,352.59Z" fill="#dadada" stroke="#fff" stroke-width="0.5" id="AF" data-name="Afghanistan"/>
                 <path d="M315.42,414.2L315.04,414.27L315.15,413.83Z" fill="#dadada" stroke="#fff" stroke-width="0.5" id="AG" data-name="Antigua and Barbuda"/>
                 <path d="M293.6,426.85L293.49,426.89L293.16,426.59L293.4,426.53Z" fill="#dadada" stroke="#fff" stroke-width="0.5" id="AW" data-name="Aruba"/>
+                </g>
                 </svg>
                 <div class = "pin usa" id="pinusa">
                     <div class="pin-body"><div class = "pin-circle">33</div></div>
@@ -772,7 +785,10 @@
                 </span>
             </p> 
             <img src = "floridawar.webp" class = "locationimage" id = "img">
-            <img src = "backbutton.webp" class = "goback" id = "goback">
+            <img src = "backbutton.png" class = "goback" id = "goback">
+            <a href="index.html" class = "home" id = "home">
+                <img src="icon.png" alt="Back to Homepage">
+            </a>
             <div class="timeline-body">
                 <div class="date-range" id="dateRange">1500 - 1550 A.D</div>
                 <img src="timeline.webp" id = "timeline" class="timeline" id="t-line">
