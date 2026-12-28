@@ -1,5 +1,4 @@
 {
-    
     "MEU1":
         {
             "infotitle": "Martin Luther - Ein feste Burg ist unser Gott [1529; Worms, Germany]",
@@ -2647,5 +2646,545 @@
             "d": "And join in rebel chorus"
         },
         "tooltip": "Insisting on singing together as united rebels, the line reflects themes of resistance through collectivism. These themes also helped define the political identity of mistreated Brisbane workers."
+    },
+    "MEU39": {
+        "infotitle": "Johann Esser / Wolfgang Langhoff / Rudi Goguel - Die Moorsoldaten [1933; Surworld, Germany]",
+        "infotitlesize": "17px",
+        "pin": "pinmeu39",
+        "year": "1933",
+        "region": "MEU",
+        "song": "Die Moorsoldaten",
+        "history": "As the cruelty towards Jews in Germany worsened under Nazi rule, prisoners began being sent to 'concentration camps', which forced many into awful working conditions and eventually death by genocidal methods. Börgermoor was one of the first Emslad concentration camps, containing opponents of the regime, unionists, and social democrats. Die Moorsoldaten, or 'The Peat Bog Soldiers', is a metaphor for the prisoners of Börgermoor, who were subject to cruel labor in uniforms and wielded shovels, creating a comparison to actual soldiers. The central theme of goign into a 'Peat Bog' describes the brutal conditions of the camp, which often lead to a 'slow death'. The piece is significant for being a widespread anti-fascist piece among other prisoners of Nazi Concentration camps.",
+        "image": "images/peatbog.jpg",
+        "video": "https://www.youtube.com/embed/hXWx_anRQTI",
+        "lyrics": {
+            "a": "Wir sind die Moorsoldaten",
+            "b": "Und ziehen mit dem Spaten",
+            "c": "Ins Moor",
+            "d": "Wir sind die Moorsoldaten"
+        },
+        "tooltip": "'Into the bog', which characterizes the grueling enslaved labor of Emsland concentration camp prisoners. The 'Peat Bog Soldier' holds irony as it describes the prisoners dressed in dirty uniforms and equipped with shovels instead of guns."
+    },
+    "MEU40": {
+        "infotitle": "Klaus Meine - Wind Of Change [1989; Wedemark, Germany]",
+        "infotitlesize": "17px",
+        "pin": "pinmeu40",
+        "year": "1989",
+        "region": "MEU",
+        "song": "Wind Of Change",
+        "history": "As singer Klaus Meine of 'The Scorpions' became moved by the cultural environment of a Moscow peace festival, he was inspired to write a song describing the fall of the Iron Curtain and the possibility of cultural exchange. Later in 1990, 'Winds of Change' was released by the band to describe the pleasant feeling of finally having both a unified Germany (after the end fo the Berlin Wall) and the removal of cultural/political borders established by the Soviet Union. He describes the feeling as a 'Wind of Change', and lists numerous ex-Soviet landmarks to describe the complete removal of divisions through eastern Europe. The song became extremely popular, and became especially significant after the fall of the Soviet Union in 1991.",
+        "image": "images/berlinwall.jpg",
+        "video": "https://www.youtube.com/embed/8FMpIiDo-Ic",
+        "lyrics": {
+            "a": "I follow the Moskva",
+            "b": "Down to Gorky Park",
+            "c": "Listening to the wind of change",
+            "d": "An August summer night"
+        },
+        "tooltip": "The 'Wind of Change' is a metaphor for the political transformation expected by the author after witnessing the end of the Berlin Wall, which he repeats as he observes ex-Soviet infrastructure and landmarks."
+    },
+    "MEU41": {
+        "infotitle": "Farin Urlaub - Deine Schuld [2003; Berlin, Germany]",
+        "infotitlesize": "17px",
+        "pin": "pinmeu41",
+        "year": "2003",
+        "region": "MEU",
+        "song": "Deine Schuld",
+        "history": "As the punk scene emerged throughout modern Europe, the German band 'Die Ärzte' wrote the piece 'Deine Schuld' (Your fault) as a call-to-action for those who suffer under oppression and political tyranny. The song directly addresses political victims, insisting that they will be the cause of their suffering if they do nothing about it. Hence, Die Ärzte places change into their hands, and believes that those who are under the same conditions must be more responsible and should take action against injustice. The piece continues to remain significant for its central theme of political advocacy, inspiring others to abandon political passiveness and instead taking a more direct and participatory approach.",
+        "image": "images/diearzte.jpg",
+        "video": "https://www.youtube.com/embed/BlfqAn1ObOU",
+        "lyrics": {
+            "a": "Hast du dich heute schon geärgert, war es heute wieder schlimm",
+            "b": "Hast du dich wieder gefragt, warum kein Mensch was unternimmt",
+            "c": "Du musst nicht akzeptieren, was dir überhaupt nicht passt",
+            "d": "Wenn du deinen Kopf nicht nur zum Tragen einer Mütze hast"
+        },
+        "tooltip": "'You don't have to accept what doesn't suit you', a line that embodies the central message of refusing political subjection. Die Ärzte instead advocates for taking action and being responsible."
+    },
+    "NAF9": {
+        "infotitle": "Mohamed Laïd Al-Khalifa - Min Djibalina [1931; Tolga, Algeria]",
+        "infotitlesize": "17px",
+        "pin": "pinnaf9",
+        "year": "1931",
+        "region": "NAF",
+        "song": "Min Djibalina",
+        "history": "The Algerian Muslim Scout was created as a part of Algeria's cultural revival under French occupation, specifically training young children to increase support for liberation efforts. The organization helped educate Algerian youth while also preserving aspects of culture of heritage, which created an indirect collective resistance to the imposition of French colonialism. The poem 'Min Djibaliana' was written by Mohamed Laïd Al-Khalifa, and was later adopted as the anthem of the Algerian Muslim Scouts. However, the piece became most significant after the Setif and Fuelma massacres of 1945, in which French authorities violently suppressed Algerian protestors. Therefore, it continues to remain significant by preserving expressions of independence for the Algerian revolution.",
+        "image": "images/muslimscout.jpg",
+        "video": "https://www.youtube.com/embed/x1-7BNT-hcM",
+        "lyrics": {
+            "a": "Min jibalina talae sawt al'ahrar yunadina liliaistiqlal",
+            "b": "Yunadina liliaistiqlali, liaistiqlal watanina",
+            "c": "Tadhiatuna lilwatan khayr min alhayaa",
+            "d": "Adhhy bihayati wabamali ealayk"
+        },
+        "tooltip": "'Our sacrifice for the homeland is better than life', which emphasizes the extent to which Algerian revolutionaries fought for the sake of independence from the French. "
+    },
+    "NAF10": {
+        "infotitle": "Hadj M'Hamed El Anka - El Hamdoulilah ma bqach istiîmar fi bladna [1962; Algiers, Algeria]",
+        "infotitlesize": "17px",
+        "pin": "pinnaf10",
+        "year": "1962",
+        "region": "NAF",
+        "song": "El Hamdoulilah ma bqach istiîmar fi bladna",
+        "history": "After a harsh and violent struggle against the French, Algeria successfully achieved independence in 1962, becoming recognized as a sovereign entity after its battle for freedom. As a chaabi musician, Hadj M'Hamed El Anka was asked to compose a piece emphasizing the joy felt by Algerians in the aftermath of the revolution, and later composed the piece 'El Hamdoulilah ma bqach istiîmar fi bladna' (Thank God, Colonialism No Longer Exists in Our Country). Later as Algeria celebrated its very first official Independence day, the piece was played across radio stations to commemorate the end of colonial rule. The piece continues to be significant as a memory of Algerian Independence efforts, while also celebrating Algeria's long-awaited freedom.",
+        "image": "images/algerianrevolution.jpg",
+        "video": "https://www.youtube.com/embed/7T-A7XXvpes",
+        "lyrics": {
+            "a": "Alhamd lilah mabiqash astiemar fi biladina",
+            "b": "Walsalat alhadi shafieana sayid bin eadnan",
+            "c": "Allah 'akbar silah almujahidin asiadana",
+            "d": "Tansar jaysh altahrir ealaa"
+        },
+        "tooltip": "'God is the Greatest, the weapon of the fighters (our masters).' The line highlights the importance of faith for many Algerian fighters, using religion as motivation to continue their struggle for independence."
+    },
+    "NAF11": {
+        "infotitle": "Hamada Ben Amor (El General) - Rais Lebled [2010; Sfax, Tunisia]",
+        "infotitlesize": "17px",
+        "pin": "pinnaf11",
+        "year": "2010",
+        "region": "NAF",
+        "song": "Rais Lebled",
+        "history": "A year before the Arab Spring, the piece 'Rais Lebled' was released by Hamada Ben Amor (El General) to criticize the oppressive nature of the Tunisian government, with officials who neglected the starvation and poor conditions of the Tunisian people. In the piece, El General directly questions the president for why there is inactivity and passiveness, when the people experience unemployment, corruption, and poverty while politicians and higher members enjoyed wealthy privileges. Not only did El General criticize the government's neglect, but also the oppressive nature of the government, especially as he was arrested in 2010 during the final days of Zine El Abidine Ben Ali's rule. The song continues to remain significant for embodying the early stages of the Tunisian revolution.",
+        "image": "images/tunisiarevolution.webp",
+        "video": "https://www.youtube.com/embed/rxtCKKFhvWw",
+        "lyrics": {
+            "a": "Rayiys albilad hani alyawm nahki maeak",
+            "b": "Biasmi wabiaism alshaeb walkuli allly eaysh fi aleadhab",
+            "c": "Mazal fm shakun yamut bialjue",
+            "d": "Yhb yakhdam bish yaeish lakina sawtah mush masmue"
+        },
+        "tooltip": "'There are still people dying of hunger, Mr. President', which openly criticizes the government's failure to maintain a stable economy and to provide for citizens suffering under starvation."
+    },
+    "SA12": {
+        "infotitle": "Bismil Azimabadi - Sarfaroshi ki Tamanna [1920; Patna, India]",
+        "infotitlesize": "17px",
+        "pin": "pinsa12",
+        "year": "1920",
+        "region": "SA",
+        "song": "Sarfaroshi ki Tamanna",
+        "history": "While India was still under British occupation, the Armritsar massacre (also known as the Jallianwala Bagh massacre) occurred when British soldiers opened fire against unarmed protestors in an enclosed area of Armritsar. The incident sparked immense outrage amongst figures of India's independence moovement, and the piece 'Sarfaroshi ki Tamanna' (The Desire for Martyrdom) was written by Bismil Azimabadi to pay respects to the memories of those were killed. The poem has a strong emphasis on anti-imperialism, believing sacrifice is an important aspect of the struggle for independence. The piece remains culturally significant as one of the most notable Urdu revolutionary pieces during the period of India's struggle for independence.",
+        "image": "images/armritsarmassacre.jpg",
+        "video": "https://www.youtube.com/embed/Fh9h0_r2qwg",
+        "lyrics": {
+            "a": "Sarfaroshi ki tamanna ab hamaare dil mein hai",
+            "b": "Dekhna hai zor kitna baazu-e-qaatil mein hai",
+            "c": "Karta nahin kyun doosra kuch baat-cheet",
+            "d": "Dekhta hun main jise woh chup teri mehfil mein hai"
+        },
+        "tooltip": "'Why does nobody speak up or engage in conversation? Whoever I look at in your gathering (or court) sits in silence', directly criticizing the passiveness of politicans to address the brutality of the massacre."
+    },
+    "SA13": {
+        "infotitle": "Abdul Gaffar Chowdhury / Altaf Mahmud - Amar Bhaiyer Rokte Rangano [1953; Dhaka, Bangladesh]",
+        "infotitlesize": "17px",
+        "pin": "pinsa13",
+        "year": "1953",
+        "region": "SA",
+        "song": "Amar Bhaiyer Rokte Rangano",
+        "history": "Amar Bhaiyer Rokte Rangano ('My Brothers' Blood-Stained') is a piece written by poet Abdul Gaffar Chowdhury to describe the bloody efforts to preserve the Bengali language despite the government's attempt to establish Urdu as the sole language. As student activists began to protest the cause, many were killed in Dhaka as policed fired upon what would later be known as 'language martyrs'. After seeing the body of student Rafiq Uddin Ahmed, Chowdhury wrote the piece to describe the merciless slaughter of the language martyrs, honoring their memory and emphasizing the cause. The piece continues to remain politically significant, even being sung every February 21st during annual commemorations to respect the martyrs of the event.",
+        "image": "images/bengalilanguagemovement.jpg",
+        "video": "https://www.youtube.com/embed/lNSBpPMZ078",
+        "lyrics": {
+            "a": "Amar bhaiyer rokhte",
+            "b": "Rangano ekushey february",
+            "c": "Ami ki bhulte pari",
+            "d": "Cheleyhara shoto mayer osru"
+        },
+        "tooltip": "Paired with the previous line, 'Can I forget the 21st of February, spattered with my brother's blood?' which describes the lament over the student protest deaths and criticizes the violent and unjustified reaction of East Pakistani police."
+    },
+    "SA14": {
+        "infotitle": "Dub Sharma - Azadi [2016; Chandigarh, India]",
+        "infotitlesize": "17px",
+        "pin": "pinsa14",
+        "year": "2016",
+        "region": "SA",
+        "song": "Azadi",
+        "history": "Jawaharlal Nehru University faced many controversies through contemporary times, and many protests have been held to oppose policy changes or controversial wrongdoings by school officials. However, an event in 2016 was organized to commemorate the death of terrorist Afzal Guru, which lead to the arrest of many students who were accused of being 'anti-nationalist'. Music producer Dub Sharma would later release a track called 'Azadi Featuring Kanhaiya Kumar and Friends' to YouTube, to support the voices of student protestors through Punjabi EDM. The piece would become significant as it became more controversial for expressing 'anti-nationalist' themes, despite being created to commemorate the speeches of arrested student union president Kanhaiya Kumar.",
+        "image": "images/jnuprotest.avif",
+        "video": "https://www.youtube.com/embed/TCRHm1pmzCI",
+        "lyrics": {
+            "a": "Oh tera pinzra mein jaal ni khana",
+            "b": "Parindey ne ud jana tera pinjra",
+            "c": "Tera muk jana saara laana baana",
+            "d": "Parindeya ne udd jana tera pinjra"
+        },
+        "tooltip": "'Your entire clan, lineage, and facade of power will come to an end.', which is paired with the line before 'I won't take the bait inside your cage'. Not only does the author condemn authority, but he threatens their fall as well."
+    },
+    "ME9": {
+        "infotitle": "Mohammad-Taqi Bahar - Morgh-e Sahar [1921; Tehran, Iran]",
+        "infotitlesize": "17px",
+        "pin": "pinme9",
+        "year": "1921",
+        "region": "ME",
+        "song": "Morgh-e Sahar",
+        "history": "As the political climate of Iran became increasingly unstable, concerns about the ceoncentration of power grew especially after the Constitutional Revolution. Many feared the government was becoming too authoritarian, and simply wanted to be free from any sort of political oppression. Mohammad-Taqi Bahar writes Morgh-e Sahar to express exactly that, using the metaphor of a bird awaiting dawn to express political freedom. The piece's second stanza was banned during Rezah Shah for more than a decade for expressing anti-tyrannical messages. The piece was also publicly performed by Qamar-al-Moluk Vaziri in 1924, as an act of protest by performing without a restrictive Persian veil. Therefore, the song remains significant for its political performances and anti-authoritarian message.",
+        "image": "images/iranconstitutional.webp",
+        "video": "https://www.youtube.com/embed/-JShTduztlw",
+        "lyrics": {
+            "a": "Morq-e sahar nāle sar kon",
+            "b": "Dāq-e mara tāze tar kon",
+            "c": "Zāhe sharar bār, in ghafas rā",
+            "d": "Bar shekan o zir o zebar kon"
+        },
+        "tooltip": "'With a fiery sigh, break this cage and turn it upside down.' which describes the author's wishes to break free from the tyrannical rule of Iran, through a collective resistance."
+    },
+    "ME10": {
+        "infotitle": "Tawfiq Zayyad / Ahmad Kaabour - Unadikum [1966; Beirut, Lebanon]",
+        "infotitlesize": "17px",
+        "pin": "pinme10",
+        "year": "1966",
+        "region": "ME",
+        "song": "Unadikum",
+        "history": "During the ongoing conflicts between Palestine and Israel, the piece 'Unadikum' (I Call to You) was written by Tawfiq Zayyad in 1966, and had a later composition in 1975 by Ahmad Kaabour. The piece rose during the beginning of the Lebanese Civil War, as the nation become subject to increasing internal violence while also being apart of Palestinian culture. The lyrics directly address the Palestinian civilians who have begun suffering as a result of the conflict, showing deep respect for their resilience during a violent period of the middle east. The song remains significant for pairing traditional Arab poetry with political expression, as a solemn anthem for those who are impacted by the political turmoil that destroys their homes and the surrounding landscape.",
+        "image": "images/lebanesecivil.jpg",
+        "video": "https://www.youtube.com/embed/ScCA1qMo3-4",
+        "lyrics": {
+            "a": "Unadîkum",
+            "b": "Eşuddu ‘ala eyadîkum",
+            "c": "Ve ebussu’l-arda tahte ni‘alîkum",
+            "d": "Ve equlu efdîkum"
+        },
+        "tooltip": "'And I kiss the ground beneath your shoes,' which conveys the respect and reverance of the author for the Palestinian people, consoling them in times of political chaos in the struggle against Israel."
+    },
+    "ME11": {
+        "infotitle": "Kurt Dahlke / Frank Fenstermacher / Axel von Klitzing (Burka Band) - Burka Blue [2003; Kabul, Afghanistan]",
+        "infotitlesize": "17px",
+        "pin": "pinme11",
+        "year": "2003",
+        "region": "ME",
+        "song": "Burka Blue",
+        "history": "Under the extremely oppressive and authoritarian rule of the Afghan government, all women were forced to wear blue full-garment clothing known as 'Burqas', which covered every area of a women's body under Islamic law. In 2002, a collaboration between German musicians Kurt dahlke and Frank Fenstermacher and an Afghan woman named Nargis led to the creation of 'Burka Band' with two other anonymous Afghan women. They later released 'Burka Blue', to describe the oppressive nature of the Burqa, and it's universal uniform which concealed the identity of every Afghan women. Ironically, the Burqa is what hides the group from being discovered and possibly executed, which emphasizes the piece's significance for criticizing the absurdity of Islamic law.",
+        "image": "images/burqa.jpg",
+        "video": "https://www.youtube.com/embed/VDJctEUPGo4",
+        "lyrics": {
+            "a": "You give me all your love",
+            "b": "You give me all your kisses",
+            "c": "And then you touch my burka",
+            "d": "And do not know who is it"
+        },
+        "tooltip": "The line is followed by 'And do no know who it is', to criticize the privacy of the Burqa, implying that the Burqa conceals the identity of Afghan women by imposing a forced piece of clothing on every one of them."
+    },
+    "EA16": {
+        "infotitle": "Tian Han / Nie Er - Yìyǒngjūn Jìnxíngqǔ [1935; Shanghai, China]",
+        "infotitlesize": "17px",
+        "pin": "pinea16",
+        "year": "1935",
+        "region": "EA",
+        "song": "Yìyǒngjūn Jìnxíngqǔ",
+        "history": "As the Japanese continued commiting more atrocities on the Chinese region of Nanjing, a call-to-action was organized by members of a Nationalist movement, eventually leading to the successful removal of Japanese occupation. While the uprising is attributed to the forces of the Republic of China, the party joined forces with early members of the Chinese Communist Party as a collective effort towards defeating the Japanese. Later, Yìyǒngjūn Jìnxíngqǔ ('March of the Volunteers') was written by Tian Han to emphasize the collective effort of citizens from every aspect of Chinese society to banish the Japanese. The piece's significance remains as it would later become adopted as the Chinese national anthem, continuing to express themes of collective action and patriotism.",
+        "image": "images/chinacommunist.webp",
+        "video": "https://www.youtube.com/embed/JVa2UFppcWk",
+        "lyrics": {
+            "a": "Qǐlái! Bù yuàn zuò núlì de rénmen!",
+            "b": "Bǎ wǒmen de xiěròu, zhù chéng wǒmen xīn de chángchéng!",
+            "c": "Zhōnghuá mínzú dàole zuì wéixiǎn de shíhòu,",
+            "d": "Měi gèrén bèi pòzhe fāchū zuìhòu de hǒushēng."
+        },
+        "tooltip": "'The Chinese nation faces its greatest peril,' describing the desire to break free from Japanese occupation. The next line 'Each one is urgently forced to emit their last roar', describes the people's call to action. "
+    },
+    "EA17": {
+        "infotitle": "Wong Ka Kui - Hǎi Kuò Tiān Kōng [1993; Hong Kong, China]",
+        "infotitlesize": "17px",
+        "pin": "pinea17",
+        "year": "1993",
+        "region": "EA",
+        "song": "Hǎi Kuò Tiān Kōng",
+        "history": "The piece was originally composed by Wong Ka Kui, member of the Hong Kong rock group Beyond in 1993. 'Boundless Oceans, Vast Skies' contains a message about perserverance and individual freedom despite the possibility of failures and ridicule. The piece itself does not have any explicit message about anti-authoritarianism, however it's significance lies in it's popularity among anti-authoritarian protests across Cantonese communities. The piece is notable for being sung during the 2014 Umbrella movement of Hong Kong, and a later anti-extradition protest in 2019. The piece continues being significant for inspiring protestors to continue their fight for Universal Suffrage, and was even sung to protest the killing of Liang Jie Cai in 2026.",
+        "image": "images/beyond.avif",
+        "video": "https://www.youtube.com/embed/EkUqd5XglaM",
+        "lyrics": {
+            "a": "Bui hei liu lei seung",
+            "b": "Sui yan do hoh yi",
+            "c": "Na wooi pa yau yat",
+            "d": "Tin ji nei gung ngoh"
+        },
+        "tooltip": "Paired with the next line, 'Why would I be afraid if one day it's just you and me?' has an underlying message of solidarity among Cantonese-speaking communities throughout Hong Kong."
+    },
+    "EA18": {
+        "infotitle": "LIHKG forum users / Thomas dgx yhl - Yuàn Róngguāng Guī Xiānggǎng [2019; Hong Kong, China]",
+        "infotitlesize": "17px",
+        "pin": "pinea18",
+        "year": "2019",
+        "region": "EA",
+        "song": "Yuàn Róngguāng Guī Xiānggǎng",
+        "history": "Directly translating to 'Glory to Hong Kong', the piece was developed by LIHKG forum users and compsed by 'Thomas dgx yhl', and become prominent during the extradition protests of 2019, opposing criminals being transferred to mainland China. The law was protested since it would likely undermine Hong Kong's independence, and many protested the legislation as a direct result. The piece is notable for not being written by a single individual, but rather by the opinions of many in an online protest forum. The song has become especially significant as a modern piece of musical criticism that advocates for sovereignty and self-determination for the 2019 Hong Kong protestors.",
+        "image": "images/2019hongkong.jpg",
+        "video": "https://www.youtube.com/embed/Pe1gTPcWyds",
+        "lyrics": {
+            "a": "Ho ji ze tou dei leoi zoi lau",
+            "b": "Ho ji ling zung jan jik fan han",
+            "c": "Ngong sau keoi mak cam naap haam seng hoeng tau",
+            "d": "Paan zi jau gwai jyu ze leoi"
+        },
+        "tooltip": "'Hold our heads high and refuse to stay silent; our shouts ring out loud and clear.' The line describes the turning point in the song from lament to direct action and a call for collective resistance."
+    },
+    "SC11": {
+        "infotitle": "Poul Henningsen / Kai Normann Andersen - Man binder os på mund og hånd [1940; Copenhagen, Denmark]",
+        "infotitlesize": "17px",
+        "pin": "pinsc11",
+        "year": "1940",
+        "region": "SC",
+        "song": "Man binder os på mund og hånd",
+        "history": "As the Nazis occupied Denmark in 1940, a song written for the play 'Dyveke' was originally meant to criticize the unjust Nazi occupation of foreign land. However, upon inspection the piece was revised out of censorship, with the theme now leaning more towards relationships and romance. The piece speaks about the false spirit of love, which is nowadays characterized by property instead of one's true emotions. However, an underlying theme of being free-spirited and refusing to surrender is still preserved within the message of the song. The piece was sung by actress Liva Weel, and sometimes the audience would remain silent after the conclusion of the piece as a sign of protest. The piece has hence become important to the Danish survival of culture under Nazi occupation.",
+        "image": "images/germandenmark.jpg",
+        "video": "https://www.youtube.com/embed/TxiGLQ5nroU",
+        "lyrics": {
+            "a": "Gribe efter blanke ting",
+            "b": "Vil hvert et lille grådigt barn.",
+            "c": "Binde andre med en ring",
+            "d": "Gør man som helbefar'n."
+        },
+        "tooltip": "'To bind others with a ring', describing how the convention of gifting luxuriously has hindered the development of true relationships, which are based on love instead of someone's property."
+    },
+    "SC12": {
+        "infotitle": "Lillebjørn Nilsen / Pete Seeger - Barn av regnbuen [1973; Oslo, Norway]",
+        "infotitlesize": "17px",
+        "pin": "pinsc12",
+        "year": "1973",
+        "region": "SC",
+        "song": "Barn av regnbuen",
+        "history": "Adapted from Pete Seeger's 'My Rainbow Race', Lillebjørn Nilsen composed the adaptation 'Barn av regnbuen' to express his desire for a calm and stable Norway, especially during the height of the Cold War. Throughout the piece, Nilsen expresses many humanitarian themes of peace, preservation of nature, and a coexistence of Norwegians from diverse backgrounds. The piece was not originally meant to criticize an authoritarian regime, but it became significant for being sung by protestors of the 2011 terrorist attacks in Norway. The piece therefore remains significant for expressing themes of peace and solidarity, which becomes deepened during times of political instability and chaos.",
+        "image": "images/nilsen.jpg",
+        "video": "https://www.youtube.com/embed/zLsptCslYKo",
+        "lyrics": {
+            "a": "En himmel full av stjerner,",
+            "b": "Blått hav så langt du ser,",
+            "c": "En jord der blomster gror,",
+            "d": "Kan du ønske mer?"
+        },
+        "tooltip": "'An world where flowers grow', which describes the author's wishes for an environmentally stable world, which is especially important in times of political chaos and environmental destruction."
+    },
+    "SC13": {
+        "infotitle": "Karpe - Lett å være rebell i kjellerleiligheten din [2015; Oslo, Norway]",
+        "infotitlesize": "17px",
+        "pin": "pinsc13",
+        "year": "2015",
+        "region": "SC",
+        "song": "Lett å være rebell i kjellerleiligheten din",
+        "history": "The Norwegian duo 'Karpe' became increasingly popular as they expressed ideas of integration and addressed cultural diaspora across the country, when anti-immigration and xenophobia became more present in contemporary Norwegian society. The duo would later release 'Lett å være rebell i kjellerleiligheten din' (Easy to Be a Rebel in Your Basement Apartment) as a part of their project 'Heisann Montebello'. The piece directly includes racist and discriminatory comments across online communities, using the content as satire to emphasize a greater criticism for perpetrators. Hence the song remains important for directly addressing xenophobic and racist sentiments during a period of immigrant diaspora in contemporary Norway.",
+        "image": "images/norwegianracism.jpeg",
+        "video": "https://www.youtube.com/embed/0f1E7Qnm_Sc",
+        "lyrics": {
+            "a": "Om du visste hva jeg ville gi for å bli som deg",
+            "b": "Bli som deg, baba, bli som deg",
+            "c": "Om du visste hva jeg ville gi for å bli som deg, din feiging",
+            "d": "Og det er så lett å være rebell i kjellerleiligheten din"
+        },
+        "tooltip": "'If you only knew what I would give to become like you, you coward.' The line directly describes the wishes and desire for ethnic minorities to receive the same privilege as Scandinavian majorities."
+    },
+    "US11": {
+        "infotitle": "Florence Reece - Which Side Are You On? [1931; Kentucky, US]",
+        "infotitlesize": "17px",
+        "pin": "pinus11",
+        "year": "1931",
+        "region": "USA",
+        "song": "Which Side Are You On?",
+        "history": "As labor disputes became increasingly prominent throughout the coal mining communities of Harlan County, effects were only worsened with the beginning of the Great Depression. Many miners were subject to wage reductions and awful working conditions, leading many to form unions to protest against unjust labor treatment. What started as a collection of unions eventually turned into armed conflict during the Harlan County War, as mine owners began suppressing union efforts. The piece 'Which side are you on?' was written by Florence Reece, wife of union organizer Sam Reece. The lyrics confront the reader by questioning their neutrality to the conflict, establishing the piece's importance to working class solidarity during difficult periods of American history.",
+        "image": "images/harlancountywar.png",
+        "video": "https://www.youtube.com/embed/VzvH5UZVQU8",
+        "lyrics": {
+            "a": "They say in Harlan County",
+            "b": "There are no neutrals there",
+            "c": "You'll either be a union man",
+            "d": "Or a thug for J. H. Blair"
+        },
+        "tooltip": "The author implies that with labor violations, you can not remain neutral. You are either a member of the labor union, or you are a 'Thug for J.H Blair' who wants to take those rights away."
+    },
+    "US12": {
+        "infotitle": "Nina Simone - Mississippi Goddam [1964; New York, US]",
+        "infotitlesize": "17px",
+        "pin": "pinus12",
+        "year": "1964",
+        "region": "USA",
+        "song": "Mississippi Goddam",
+        "history": "After several young African-American girls lost their lives as a reuslt of the racially-targetted Birmingham bombings, famous musician Nina Simone was so emotionally stricken that she actually planned a physical retaliation. However, she instead turned to music, and composed 'Mississippi Goddamn' to express her backlash for the incident. Throughout the piece, she expresses an emotional sorrow for the lives taken by systemic racism, while also expressing fury at the 'gradual' waiting of African-Americans for the establishment of social equality. Her piece became significant to the peak of the civil-rights movement, and many radio stations even refused to play the piece due to its explicit approach to addressing violent acts of discrimination.",
+        "image": "images/birminghambombing.webp",
+        "video": "https://www.youtube.com/embed/ghhaREDM3X8",
+        "lyrics": {
+            "a": "Hound dogs on my trail",
+            "b": "School children sitting in jail",
+            "c": "Black cat cross my path",
+            "d": "I think every day's gonna be my last"
+        },
+        "tooltip": "The black cat is a common superstition for bad luck in American culture. By implying that one crosses her path, the author describes the dangerous political climate of the south by not knowing which day will be 'her last'."
+    },
+    "US13": {
+        "infotitle": "Kendrick Lamar - Alright [2015; California, US]",
+        "infotitlesize": "17px",
+        "pin": "pinus13",
+        "year": "2015",
+        "region": "USA",
+        "song": "Alright",
+        "history": "During the early periods of the 'Black Lives Matter' movement, rap artists such as Kendrick Lamar wrote songs such as 'Alright' to criticize the systemic racism that had taken the status and lives of African-Americans across the country. Kendrick wrote the piece as a part of his album 'To Pimp a Butterfly' in 2015, and the album itself expresses topics of economic inequality, police brutality, and psychological torment from cycles of racism. The piece was not originally written out of protest, however the song has been sung by BLM protestors during confrontations with the politce. The song is significant for raising awareness about African-American oppression and discrimination, while comforting those affected by it by repeating how things will be 'alright'.",
+        "image": "images/blm.webp",
+        "video": "https://www.youtube.com/embed/WVqMxLh69aM",
+        "lyrics": {
+            "a": "Uh, and when I wake up",
+            "b": "I recognize you're looking at me for the pay cut",
+            "c": "But homicide be looking at you from the face down",
+            "d": "What MAC-11 even boom with the bass down?"
+        },
+        "tooltip": "The line is paired with the previous one to emphasize the financial exploitation and inflicted violence among African-Americans, describing the unjust cruelty of systemic racism in America."
+    },
+    "SEA8": {
+        "infotitle": "Wage Rudolf Supratman - Indonesia Raya [1928; Jakarta, Indonesia]",
+        "infotitlesize": "17px",
+        "pin": "pinsea8",
+        "year": "1928",
+        "region": "SEA",
+        "song": "Indonesia Raya",
+        "history": "While Indonesia was still under the occupation of Dutch rule, Indonesian youth often wanted to create a unifying cultural identity, especially while many were divided by differences in language. As the Second Indonesian Youth congress was established in 1928, a Youth Pledge was initiated that placed emphasis on creating a single, indivisible cultural identity for Indonesian people, especially while being under occupation by the Dutch. 'Indonesia Raya' was composed by Wage Rudolf Supratman, and the piece became critical as the Indonesian independence movement became more prominent. The piece continues to remain significant for preserving the efforts of the movement, later becoming adopted as Indonesia's national anthem.",
+        "image": "images/indonesianrevolution.jpg",
+        "video": "https://www.youtube.com/embed/Rc2dG7uMlhA",
+        "lyrics": {
+            "a": "Indonesia, tanah airku",
+            "b": "Tanah tumpah darahku",
+            "c": "Di sanalah aku berdiri",
+            "d": "Jadi pandu ibuku"
+        },
+        "tooltip": "'There I stand', which is followed by 'to be the guide/scout of my motherland'. These lines describe the liberated identity of Indonesian people, forever free from colonial rule and opposition."
+    },
+    "SEA9": {
+        "infotitle": "Tôn Thất Lập - Hát cho dân tôi nghe [1966; Huế, Vietnam]",
+        "infotitlesize": "17px",
+        "pin": "pinsea9",
+        "year": "1966",
+        "region": "SEA",
+        "song": "Hát cho dân tôi nghe",
+        "history": "As the Vietnam War progressed into further stages of violence and brutality, civilians from both Vietnam and the United States questioned the ultimate motives of the war itself. Many student protests were organized on both sides of the war, demanding for a withdrawal from the conflict immediately. 'Hát cho dân tôi nghe' (Sing for My People to Hear) was written by youg musician Tôn Thất Lập in 1966, become popular among student and youth protestors, expressing themes of anti-war activism through traditional Vietnamese music. The piece remains historically and politically significant for capturing the cultural activism of young individuals during mid-war controversies, preserving traditional Vietnamese music elements while emphasizing a collective resistance.",
+        "image": "images/vietnamstudentprotest.jpg",
+        "video": "https://www.youtube.com/embed/ye5TBkvFJ1w",
+        "lyrics": {
+            "a": "Hát cho dân tôi nghe tiếng hát tung cờ ngày nào",
+            "b": "Hát cho đêm thiên thu lửa cháy bên trại giặc thù",
+            "c": "Hát âm u trong đêm muôn cánh tay đang dậy lên",
+            "d": "Hát cho anh công nhân xiềng xích như mây tan hoang"
+        },
+        "tooltip": "'Singing somberly in the night as countless arms rise up', which describes the lament of Vietnamese citizens as they protest the ongoing war for its cruelty and unjustified violence."
+    },
+    "SEA10": {
+        "infotitle": "Rap Against Dictatorship - Prathet Ku Mee [2018; Bangkok, Thailand]",
+        "infotitlesize": "17px",
+        "pin": "pinsea10",
+        "year": "2018",
+        "region": "SEA",
+        "song": "Prathet Ku Mee",
+        "history": "During the aftermath of Thailand's 2014 military coup, Thailand became ruled by an oppressive military regime, and had significant restrictions on protests and organizing activist events. Despite having a promise of returning democratic elections, there was an increasing uncertainty among people as the government's oppression worsened. A group called 'Rap Against Dictatorship' created the track 'Prathet Ku Mee' (My Country Has) to expose the corruption and lack of accountability of government officials, especially after killing an endangered species. The public outrage cemented the song's significance, and later attempts to take legal action against the piece only increased support for democratic demonstrations against the military regime.",
+        "image": "images/thaicoupdetat.avif",
+        "video": "https://www.youtube.com/embed/Pe1gTPcWyds",
+        "lyrics": {
+            "a": "T̄ĥā phwk khuṇ mị̀rū̂ wêy ẁā pratheṣ̄ nī̀ mī xarị",
+            "b": "Deī̌yw phwk p̄hm thậngh̄md ca lèā h̄ı̂ fạng",
+            "c": "Pratheṣ̄ thī̀ s̄eụ̄xdả h̄n̂ā khamả pherāa Riffle",
+            "d": "Pratheṣ̄ thī̀ phl̀ām tæ̀ ṣ̄īl ṭhrrm tæ̀ xāchỵākrrm s̄ūng kẁā Eiffel"
+        },
+        "tooltip": "'The country where a black panther fell face-first because of a rifle'. The line specifically refers to the illegal poaching of an endangered panther species, with a corrupt billionaire and his friends being found responsible."
+    },
+    "CEA7": {
+        "infotitle": "Mirjaqyp Dulatuly - Alash Marşı [1918; Semey, Kazakhstan]",
+        "infotitlesize": "17px",
+        "pin": "pincea7",
+        "year": "1918",
+        "region": "CEA",
+        "song": "Alash Marşı",
+        "history": "During the collapse of the Russian empire (as a result of the Russian Revolution), Kazakh leaders and political figures decided to create an autonomous political entity to preserve culture and territory. The movement became known as the Alash movement, and even established an Alash militia to increase protection of traditional Kazakh heritage and political rights. While the melody is disputed, Alash Marşı is a march (supposedly) written by Mirjaqyp Dulatuly to emphasize themes of collective patriotism among members of the Alash militia. The piece preserves the efforts of Alash militia to fight honorably for their nation, while also emphasizing the natural beauty of their homeland, hence becoming significant for describing the efforts of short lived Alash movement.",
+        "image": "images/alashmilitia.jpg",
+        "video": "https://www.youtube.com/embed/LOWVd_bgIDA",
+        "lyrics": {
+            "a": "Kez bolğan soñ ker zaman bizdiñ baqqa",
+            "b": "Jaw jarağın asınıp mindik atqa",
+            "c": "Zaman-ay!",
+            "d": "El qorğaytın erlerge bul bir zor sın"
+        },
+        "tooltip": "'Alas, the times!', which helped glorify the revolutionary aspect of being apart of the Alash movement. The lines before also celebrate the freedom from Soviet occupation, despite being short lived."
+    },
+    "CEA8": {
+        "infotitle": "Abirbek Tinali - Zheltoksan Zheli [1986; Taraz, Kazakhstan]",
+        "infotitlesize": "17px",
+        "pin": "pincea8",
+        "year": "1986",
+        "region": "CEA",
+        "song": "Zheltoksan Zheli",
+        "history": "While Kazkhstan was under Soviet occupation, the Jeltoqsan uprising occurred in Almaty in 1986, after Moscow officials replaced the secretary of the Kazakh Communist party with an unqualified non-Kazakh secretary. The replacement's controversy sparked controversy amongst Soviet-Kazakh communities, creating an outrage over the neglectful decision-making of the Soviet government. While living in the area of the uprising, Abirbek Tinali composed 'Zheltoksan Zheli' (December Wind) to characterize the uprising's rage as a 'December Wind'. The piece's significance remains crucial for preserving the efforts of the massacred in the uprising, especially after Kazakhstan gained independence once the Soviet Union dissolved.",
+        "image": "images/jeltoqsan.jpg",
+        "video": "https://www.youtube.com/embed/qSFQJyKJyPc",
+        "lyrics": {
+            "a": "Keletin mülde jaydarlı.",
+            "b": "Sol jılı biraq,",
+            "c": "Ädetten jıraq",
+            "d": "Körindi şın aq aybarlı."
+        },
+        "tooltip": "Paired with the previous and next line, 'far from how it normally is, it appeared truly stern and formidable.' The line compares the coming winter to the fallen and chaotic state of Kazakh democracy"
+    },
+    "CEA9": {
+        "infotitle": "Begish / Adilla beatz - Sayasat [2020; Bishkek, Kyrgyzstan]",
+        "infotitlesize": "17px",
+        "pin": "pincea9",
+        "year": "2020",
+        "region": "CEA",
+        "song": "Sayasat",
+        "history": "As the COVID-19 pandemic began affecting every corner of the world, Kyrgyz rapper Begish decided to collaborate with Adilla beatz to address the corruption of the Kyrgyz government. The lyrics specifically accuse officials of manipulating votes and exploiting the trust of the people, for the sake of gaining political power and social status. The music video itself contributes to the song's central theme of anti-corruption, as it depicts Begish being arrested by a police officer. Hence, the song has a very apparent criticism towards the hypocrisy and corruption of Kyrgyz officials, establishing the song's significance for holding politicians accountable during times of struggle and suffering, such as the COVID-19 pandemic.",
+        "image": "images/kyrgyzcovid.jpg",
+        "video": "https://www.youtube.com/embed/_VHsu82IkeU",
+        "lyrics": {
+            "a": "Kança adam dobuş berip",
+            "b": "Saga öz ümütün salgan",
+            "c": "Keebirlerin satıp aldıŋ",
+            "d": "Taktıga oturup kaldıŋ"
+        },
+        "tooltip": "'You bought some of them' which is followed by 'and ended up sitting on the throne'. The line directly criticizes the corrupt ascension of the president, exposing the flaws of Kygryzstan's political system."
+    },
+    "SOA8": {
+        "infotitle": "Francisco Pezoa - Canto a la Pampa [1908; Iquique, Chile]",
+        "infotitlesize": "17px",
+        "pin": "pinsoa8",
+        "year": "1908",
+        "region": "SOA",
+        "song": "Canto a la Pampa",
+        "history": "During the Santa Maria School massacre of 1907, many families and laborers were violently suppressed by Chilean military as they protested unfair working conditions and labor violations. Negotiations were nonexistent, and the violent reaction to the labor strike sparked outrage amongst the working class communities of Chile. Hence, 'Canto a la Pampa' (Song of the Pampa) was written by Francisco Pezoa to preserve the memories of protestors who were killed for demanding bettter working conditions. The piece was even performed by Quilapayun in 1968, which increased the piece's popularity among the left-wing and democratic communities of Chile. It remains important for describing the emotional atmosphere of distraught families who were connected to the protest movement.",
+        "image": "images/santamariaprotest.jpg",
+        "video": "https://www.youtube.com/embed/iZz4ZPiLNLA",
+        "lyrics": {
+            "a": "Canto a la pampa, la tierra triste",
+            "b": "Réproba tierra de maldición",
+            "c": "Que de verdores jamás se viste",
+            "d": "Ni en lo más bello de la estación"
+        },
+        "tooltip": "'That never dresses itself in greenery.' which is followed by 'Not even in the loveliest part of the season.' These emphasize the loss of natural beauty of the Chilean land, expressing sadness for the violent atrocities at Santa Maria."
+    },
+    "SOA9": {
+        "infotitle": "Gabriel o Pensador - Até Quando? [2001; Rio de Janeiro, Brazil]",
+        "infotitlesize": "17px",
+        "pin": "pinsoa9",
+        "year": "2001",
+        "region": "SOA",
+        "song": "Até Quando?",
+        "history": "Until When?' was written by musician Gabriel o Pensador in 2001, to emphasize a call-to-action for Brazilian people who criticized the corrupt and exploitive nature of the Brazilian government. As the government becomes more scandalous, Pensador asks Brazilians how much longer they will tolerate these injustices until finally choosing to take action. The lyrics itself describe the declining state of Brazil, with unemployment, failed education, and police brutality ruining the country while many choose to be bystanders. The song becomes important for advocating for civic participation, raising awareness about the government's inability to repair aspects of society while insisting that Brazilians must reconsider refusing to take action in demonstrations.",
+        "image": "images/brazilprotest.avif",
+        "video": "https://www.youtube.com/embed/atXuxbc7zZk",
+        "lyrics": {
+            "a": "Até quando você vai ficar usando rédea",
+            "b": "Rindo da própria tragédia?",
+            "c": "Até quando você vai ficar usando rédea",
+            "d": "Pobre, rico ou classe média?"
+        },
+        "tooltip": "'Until when will you keep wearing reins', followed by 'Poor, rich, or middle class!' These lines describe the urgent accountability of every individual in Brazil against political corruption, regardless of social status."
+    },
+    "LSOA2": {
+        "infotitle": "Sergio Ortega - El pueblo unido jamás será vencido [1973; Santiago, Chile]",
+        "infotitlesize": "17px",
+        "pin": "pinlsoa2",
+        "year": "1973",
+        "region": "LSOA",
+        "song": "El pueblo unido jamás será vencido",
+        "history": "During a period of political turmoil and two-sided conflict in Chile, Allende supporters and Chile's socialist coalition constantly clashed with conservative opponents  and generated violent conflicts throughout the nation. Sergio Ortega wrote 'El pueblo unido jamás será vencido' (The People United Will Never Be Defeated) not necessarily as a work of criticism, but political survival for the members of the socialist coalition. As the coalition finally lost their power after Allende was deposted in a  military coup, the left-wing movement of Chile was ultimately suppressed. However, the piece became significant for continuing to be played by the exiled musical group Quilapayun, preserving the memory of the coalition.",
+        "image": "images/chilecoupdetat.avif",
+        "video": "https://www.youtube.com/embed/zzZeU9Ko02A",
+        "lyrics": {
+            "a": "De pie cantar [luchar], que vamos a triunfar",
+            "b": "Avanzan ya banderas de unidad",
+            "c": "Y tú vendrás marchando junto a mi",
+            "d": "Y así verás tu canto y tu bandera"
+        },
+        "tooltip": "'And you will come marching beside me' which is followed by 'so you will see your song and your flag flourish', describing the call-to-action for exiled and suppressed supporters of the fallen left-wing party of Chile."
     }
 }

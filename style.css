@@ -24,6 +24,7 @@ html, body {
   top: 3%;
   left: 50%;
   transform: translateX(-50%);
+  pointer-events: auto;
 
   font-family: "Libre Franklin", sans-serif;
   font-size: 48px;
@@ -33,7 +34,6 @@ html, body {
 
   color: black;
   -webkit-text-stroke: 0.5px white;
-
   background: rgba(60, 60, 60, 0.5);
   padding: 8px 18px;
   border-radius: 8px;
@@ -464,6 +464,24 @@ html, body {
   left: 65.4%;
 }
 
+.sc11{
+  display: none;
+  top: 81.2%;
+  left: 63.1%;
+}
+
+.sc12{
+  display: none;
+  top: 63.5%;
+  left: 60.3%;
+}
+
+.sc13{
+  display: none;
+  top: 63.5%;
+  left: 60.3%;
+}
+
 .naf{
   display: block;
   animation: stretchUp 0.5s ease forwards;
@@ -548,6 +566,24 @@ html, body {
   left: 65%;
 }
 
+.cea7{
+  display: none;
+  top: 21.5%;
+  left: 73%;
+}
+
+.cea8{
+  display: none;
+  top: 46.5%;
+  left: 62%;
+}
+
+.cea9{
+  display: none;
+  top: 48%;
+  left: 62.7%;
+}
+
 .ea1{
   display: none;
   top: 52.5%;
@@ -630,6 +666,24 @@ html, body {
   display: none;
   top: 56%;
   left: 58.5%;
+}
+
+.ea16{
+  display: none;
+  top: 68.4%;
+  left: 48.5%;
+}
+
+.ea17{
+  display: none;
+  top: 91.4%;
+  left: 35.2%;
+}
+
+.ea18{
+  display: none;
+  top: 91.4%;
+  left: 35.2%;
 }
 
 .ca{
@@ -742,6 +796,24 @@ html, body {
   display: none;
   top: 28.5%;
   left: 41.5%;
+}
+
+.me9{
+  display: none;
+  top: 39%;
+  left: 60.5%;
+}
+
+.me10{
+  display: none;
+  top: 43%;
+  left: 31%;
+}
+
+.me11{
+  display: none;
+  top: 41.4%;
+  left: 91.8%;
 }
 
 .rus{
@@ -1048,6 +1120,24 @@ html, body {
   left: 91%;
 }
 
+.meu39{
+  display: none;
+  top: 37%;
+  left: 57.4%;
+}
+
+.meu40{
+  display: none;
+  top: 39.8%;
+  left: 61%;
+}
+
+.meu41{
+  display: none;
+  top: 39.8%;
+  left: 67%;
+}
+
 .rus3{
   display: none;
   top: 96%;
@@ -1114,6 +1204,24 @@ html, body {
   left: 86%;
 }
 
+.us11{
+  display: none;
+  top: 51%;
+  left: 74%;
+}
+
+.us12{
+  display: none;
+  top: 38%;
+  left: 92.5%;
+}
+
+.us13{
+  display: none;
+  top: 59%;
+  left: 11.3%;
+}
+
 .naf1{
   display: none;
   top: 54%;
@@ -1160,6 +1268,24 @@ html, body {
   display: none;
   top: 0%;
   left: 38%;
+}
+
+.naf9{
+  display: none;
+  top: 2%;
+  left: 39%;
+}
+
+.naf10{
+  display: none;
+  top: -2.5%;
+  left: 38%;
+}
+
+.naf11{
+  display: none;
+  top: 2.2%;
+  left: 48.7%;
 }
 
 .saf1{
@@ -1234,6 +1360,24 @@ html, body {
   left: 56.8%;
 }
 
+.sa12{
+  display: none;
+  top: 30.4%;
+  left: 65%;
+}
+
+.sa13{
+  display: none;
+  top: 32.5%;
+  left: 74.5%;
+}
+
+.sa14{
+  display: none;
+  top: 15%;
+  left: 49%;
+}
+
 .sea1{
   display: none;
   top: 63%;
@@ -1274,6 +1418,24 @@ html, body {
   display: none;
   top: 36%;
   left: 64.2%;
+}
+
+.sea8{
+  display: none;
+  top: 87.3%;
+  left: 38.4%;
+}
+
+.sea9{
+  display: none;
+  top: 30.5%;
+  left: 39.5%;
+}
+
+.sea10{
+  display: none;
+  top: 38.4%;
+  left: 27%;
 }
 
 .soa1{
@@ -1318,10 +1480,28 @@ html, body {
   left: 82%;
 }
 
+.soa8{
+  display: none;
+  top: 77%;
+  left: 32.7%;
+}
+
+.soa9{
+  display: none;
+  top: 86.4%;
+  left: 82%;
+}
+
 .lsoa1{
   display: none;
   top: 22%;
   left: 42.8%;
+}
+
+.lsoa2{
+  display: none;
+  top: 17%;
+  left: 21%;
 }
 
 .oea1{
